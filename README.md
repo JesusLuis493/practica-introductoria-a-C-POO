@@ -1,3 +1,4 @@
+HEAD
 # 🏦 Proyecto: Cuenta Bancaria en C#
 
 Este proyecto es una práctica de Programación Orientada a Objetos (POO) desarrollada en C# como parte del tercer semestre de Ingeniería en Sistemas,
@@ -34,3 +35,7 @@ dotnet run
 
 //como preferencia personal ejecutar desde Viusal Studio Code por medio del comando
 > .NET: Generate Assets for Build and Debug
+
+# practica-introductoria-a-C-POO
+Esta practica consta de un sistema de banco con operacion simples usando C# y POO, poniendo como base los conosimientos adquiridos anteriormente en C++
+ acf87b796c119691a2095a84295c33fd006d4f46
