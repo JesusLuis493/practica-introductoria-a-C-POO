@@ -1,0 +1,14 @@
+/home/jesus/finalproyectcs/bin/Debug/net8.0/finalproyectcs
+/home/jesus/finalproyectcs/bin/Debug/net8.0/finalproyectcs.deps.json
+/home/jesus/finalproyectcs/bin/Debug/net8.0/finalproyectcs.runtimeconfig.json
+/home/jesus/finalproyectcs/bin/Debug/net8.0/finalproyectcs.dll
+/home/jesus/finalproyectcs/bin/Debug/net8.0/finalproyectcs.pdb
+/home/jesus/finalproyectcs/obj/Debug/net8.0/finalproyectcs.GeneratedMSBuildEditorConfig.editorconfig
+/home/jesus/finalproyectcs/obj/Debug/net8.0/finalproyectcs.AssemblyInfoInputs.cache
+/home/jesus/finalproyectcs/obj/Debug/net8.0/finalproyectcs.AssemblyInfo.cs
+/home/jesus/finalproyectcs/obj/Debug/net8.0/finalproyectcs.csproj.CoreCompileInputs.cache
+/home/jesus/finalproyectcs/obj/Debug/net8.0/finalproyectcs.dll
+/home/jesus/finalproyectcs/obj/Debug/net8.0/refint/finalproyectcs.dll
+/home/jesus/finalproyectcs/obj/Debug/net8.0/finalproyectcs.pdb
+/home/jesus/finalproyectcs/obj/Debug/net8.0/finalproyectcs.genruntimeconfig.cache
+/home/jesus/finalproyectcs/obj/Debug/net8.0/ref/finalproyectcs.dll
